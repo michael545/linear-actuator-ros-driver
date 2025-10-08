@@ -1,0 +1,38 @@
+[0.025s] Invoking command in '/home/ubuntu/ros2_ws/src/cpp_gpio_actuator/build/cpp_gpio_actuator': CMAKE_PREFIX_PATH=/home/ubuntu/ezmap_ws/install/ubiquity_motor_ros2:/home/ubuntu/ezmap_ws/install/ubiquity_motor_ros2_msgs:/home/ubuntu/ezmap_ws/install/ezmap_bringup:/home/ubuntu/ezmap_ws/install/stag_detect:/home/ubuntu/ros2_ws/install/actuator_driver:/home/ubuntu/ezmap_ws/install/magni_description:/home/ubuntu/ezmap_ws/install/ezpkg_video_screen:/home/ubuntu/ezmap_ws/install/ezpkg_rosbag_widget:/home/ubuntu/ezmap_ws/install/ezpkg_photo_widget:/home/ubuntu/ezmap_ws/install/ezpkg_map_screen:/home/ubuntu/ezmap_ws/install/ezpkg_map_saving:/home/ubuntu/ezmap_ws/install/ezpkg_calibration_widget:/home/ubuntu/ezmap_ws/install/ezmap_web:/home/ubuntu/ezmap_ws/install/ezmap_autoloader_web:/opt/ros/jazzy:/home/ubuntu/ezmap_ws/install/route_select_ui_msgs:/home/ubuntu/ezmap_ws/install/route_select_ui:/home/ubuntu/ezmap_ws/install/move_smooth:/home/ubuntu/ezmap_ws/install/move_smooth_msgs:/home/ubuntu/ezmap_ws/install/lslidar_driver:/home/ubuntu/ezmap_ws/install/lslidar_msgs:/home/ubuntu/ezmap_ws/install/ld19_lidar:/home/ubuntu/ezmap_ws/install/iris_lama_ros:/home/ubuntu/ezmap_ws/install/iris_lama_ros_msgs:/home/ubuntu/ezmap_ws/install/iris_lama:/home/ubuntu/ezmap_ws/install/aruco_detect:/home/ubuntu/ezmap_ws/install/fiducial_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_views:/home/ubuntu/ezmap_ws/install/ezpkg_video_screen_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_rosbag_widget_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_photo_widget_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_map_screen_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_calibration_widget_msgs:/home/ubuntu/ezmap_ws/install/ezmap_web_msgs:/home/ubuntu/ros2_ws/install/camera_ros:/home/ubuntu/zenoh_ws/install/zenoh_security_tools:/home/ubuntu/zenoh_ws/install/rmw_zenoh_cpp:/home/ubuntu/zenoh_ws/install/zenoh_cpp_vendor:/home/ubuntu/ament_ws/install/ament_cmake_vendor_package:/home/ubuntu/ament_ws/install/ament_cmake_test:/home/ubuntu/ament_ws/install/ament_cmake_python:/home/ubuntu/ament_ws/install/ament_cmake_export_dependencies:/home/ubuntu/ament_ws/install/ament_cmake_libraries:/home/ubuntu/ament_ws/install/ament_cmake_core:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor /usr/bin/cmake /home/ubuntu/ros2_ws/src/cpp_gpio_actuator -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/src/cpp_gpio_actuator/install/cpp_gpio_actuator
+[0.283s] -- The C compiler identification is GNU 13.3.0
+[0.692s] -- The CXX compiler identification is GNU 13.3.0
+[0.732s] -- Detecting C compiler ABI info
+[0.916s] -- Detecting C compiler ABI info - done
+[0.938s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.942s] -- Detecting C compile features
+[0.943s] -- Detecting C compile features - done
+[0.961s] -- Detecting CXX compiler ABI info
+[1.143s] -- Detecting CXX compiler ABI info - done
+[1.167s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.168s] -- Detecting CXX compile features
+[1.169s] -- Detecting CXX compile features - done
+[1.187s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.553s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.831s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.953s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.991s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.042s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.095s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.302s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.317s] -- Found rmw_zenoh_cpp: 0.2.6 (/home/ubuntu/zenoh_ws/install/rmw_zenoh_cpp/share/rmw_zenoh_cpp/cmake)
+[2.323s] -- Using RMW implementation 'rmw_zenoh_cpp' as default
+[2.533s] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+[2.534s] -- Checking for module 'libgpiodcxx'
+[2.656s] --   Package 'libgpiodcxx', required by 'virtual:world', not found
+[2.656s] [31mCMake Error at /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake:619 (message):
+[2.656s]   The following required packages were not found:
+[2.656s] 
+[2.656s]    - libgpiodcxx
+[2.656s] 
+[2.657s] Call Stack (most recent call first):
+[2.657s]   /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake:841 (_pkg_check_modules_internal)
+[2.657s]   CMakeLists.txt:14 (pkg_check_modules)
+[2.657s] 
+[2.657s] [0m
+[2.657s] -- Configuring incomplete, errors occurred!
+[2.669s] Invoked command in '/home/ubuntu/ros2_ws/src/cpp_gpio_actuator/build/cpp_gpio_actuator' returned '1': CMAKE_PREFIX_PATH=/home/ubuntu/ezmap_ws/install/ubiquity_motor_ros2:/home/ubuntu/ezmap_ws/install/ubiquity_motor_ros2_msgs:/home/ubuntu/ezmap_ws/install/ezmap_bringup:/home/ubuntu/ezmap_ws/install/stag_detect:/home/ubuntu/ros2_ws/install/actuator_driver:/home/ubuntu/ezmap_ws/install/magni_description:/home/ubuntu/ezmap_ws/install/ezpkg_video_screen:/home/ubuntu/ezmap_ws/install/ezpkg_rosbag_widget:/home/ubuntu/ezmap_ws/install/ezpkg_photo_widget:/home/ubuntu/ezmap_ws/install/ezpkg_map_screen:/home/ubuntu/ezmap_ws/install/ezpkg_map_saving:/home/ubuntu/ezmap_ws/install/ezpkg_calibration_widget:/home/ubuntu/ezmap_ws/install/ezmap_web:/home/ubuntu/ezmap_ws/install/ezmap_autoloader_web:/opt/ros/jazzy:/home/ubuntu/ezmap_ws/install/route_select_ui_msgs:/home/ubuntu/ezmap_ws/install/route_select_ui:/home/ubuntu/ezmap_ws/install/move_smooth:/home/ubuntu/ezmap_ws/install/move_smooth_msgs:/home/ubuntu/ezmap_ws/install/lslidar_driver:/home/ubuntu/ezmap_ws/install/lslidar_msgs:/home/ubuntu/ezmap_ws/install/ld19_lidar:/home/ubuntu/ezmap_ws/install/iris_lama_ros:/home/ubuntu/ezmap_ws/install/iris_lama_ros_msgs:/home/ubuntu/ezmap_ws/install/iris_lama:/home/ubuntu/ezmap_ws/install/aruco_detect:/home/ubuntu/ezmap_ws/install/fiducial_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_views:/home/ubuntu/ezmap_ws/install/ezpkg_video_screen_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_rosbag_widget_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_photo_widget_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_map_screen_msgs:/home/ubuntu/ezmap_ws/install/ezpkg_calibration_widget_msgs:/home/ubuntu/ezmap_ws/install/ezmap_web_msgs:/home/ubuntu/ros2_ws/install/camera_ros:/home/ubuntu/zenoh_ws/install/zenoh_security_tools:/home/ubuntu/zenoh_ws/install/rmw_zenoh_cpp:/home/ubuntu/zenoh_ws/install/zenoh_cpp_vendor:/home/ubuntu/ament_ws/install/ament_cmake_vendor_package:/home/ubuntu/ament_ws/install/ament_cmake_test:/home/ubuntu/ament_ws/install/ament_cmake_python:/home/ubuntu/ament_ws/install/ament_cmake_export_dependencies:/home/ubuntu/ament_ws/install/ament_cmake_libraries:/home/ubuntu/ament_ws/install/ament_cmake_core:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor /usr/bin/cmake /home/ubuntu/ros2_ws/src/cpp_gpio_actuator -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/src/cpp_gpio_actuator/install/cpp_gpio_actuator
